@@ -41,5 +41,5 @@ test('SauceDemo End to End Flow', async ({ page }) => {
 
   // Verify order completion
   await expect(page.locator('.complete-header')).toHaveText('Thank you for your order!');
-  await page.waitForTimeout("2000");
+  //await page.waitForTimeout("2000");
 });
