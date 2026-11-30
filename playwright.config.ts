@@ -35,7 +35,7 @@ export default defineConfig({
     /*Bypass SSL/TLScertificate warnings */
     ignoreHTTPSErrors: true,
      
-    headless: false,
+    headless: true,
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
    // trace: 'on-first-retry',
   },
